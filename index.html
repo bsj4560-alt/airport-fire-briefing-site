@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<title>공항소방 브리핑</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318222b'/%3E%3Cpath d='M16 5v6M16 13.5v6M16 22v5' stroke='%23cfe23a' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./styles.css">
+<script>
+  // 화면이 번쩍이지 않도록 그리기 전에 테마를 먼저 정한다
+  try { var t = localStorage.getItem('briefing.theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="top-row">
+      <h1>공항소방 브리핑</h1>
+      <div class="top-actions">
+        <button id="refresh" class="icon-btn" type="button" aria-label="새로고침">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 5v6h-6"/></svg>
+        </button>
+        <button id="theme" class="icon-btn" type="button" aria-label="밝은 화면/어두운 화면 전환">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </div>
+    <p class="status"><span id="updated">불러오는 중…</span><span id="new-count" class="new-badge" hidden></span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="briefings" class="briefings" hidden aria-label="핵심 브리핑"></section>
+
+  <div class="sticky">
+    <nav id="tabs" class="tabs scroller" aria-label="카테고리"></nav>
+  </div>
+
+  <section class="filters" aria-label="세부 필터">
+    <input id="search" type="search" placeholder="제목·언론사 검색" aria-label="키워드 검색" autocomplete="off" enterkeyhint="search">
+    <div class="filter-row">
+      <select id="lang" aria-label="출처 언어">
+        <option value="all">국내+해외</option>
+        <option value="ko">국내</option>
+        <option value="en">해외·번역</option>
+      </select>
+      <select id="period" aria-label="기간">
+        <option value="0">전체 기간</option>
+        <option value="1">24시간</option>
+        <option value="7">7일</option>
+        <option value="30">30일</option>
+      </select>
+      <button id="unread" class="chip" type="button" aria-pressed="false">안 읽은 글만</button>
+    </div>
+    <div id="tags" class="scroller tags" role="group" aria-label="영향 요인 태그"></div>
+  </section>
+
+  <p id="result" class="result" role="status"></p>
+  <div id="list" class="list"></div>
+  <button id="more" class="btn more" type="button" hidden>더 보기</button>
+
+  <footer class="foot">
+    <details id="health"><summary>수집 소스 확인 중</summary><div id="health-body"></div></details>
+    <p>매일 한국시간 01:00 · 07:00 · 13:00 · 19:00에 자동으로 갱신됩니다. 실제 반영은 조금 늦을 수 있습니다.</p>
+    <div class="backup">
+      <button id="export" class="btn" type="button">북마크 내보내기</button>
+      <button id="import" class="btn" type="button">북마크 가져오기</button>
+      <input id="import-file" type="file" accept=".json,application/json" hidden>
+    </div>
+    <p>북마크와 읽음 표시는 이 기기의 브라우저에만 저장됩니다. 기기를 바꾸기 전에 내보내 두세요.</p>
+  </footer>
+</main>
+<div id="toast" class="toast" role="status" hidden></div>
+<noscript>이 페이지는 자바스크립트가 필요합니다.</noscript>
+<script src="./app.js"></script>
+</body>
+</html>

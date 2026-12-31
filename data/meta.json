@@ -1,0 +1,512 @@
+{
+  "updated_at": "2026-12-31T04:49:58Z",
+  "updated_at_kst": "2026-12-31 13:49",
+  "total_count": 394,
+  "new_24h_count": 81,
+  "categories": [
+    {
+      "id": "ems",
+      "name": "응급의료"
+    },
+    {
+      "id": "paramedic",
+      "name": "응급구조사"
+    },
+    {
+      "id": "airport-fire",
+      "name": "공항소방"
+    },
+    {
+      "id": "impact-factors",
+      "name": "공항소방 영향 요인"
+    },
+    {
+      "id": "regularization",
+      "name": "정규직화 직렬"
+    },
+    {
+      "id": "airport-safety",
+      "name": "공항 안전직"
+    }
+  ],
+  "category_counts": {
+    "ems": 202,
+    "paramedic": 50,
+    "airport-fire": 44,
+    "impact-factors": 54,
+    "regularization": 54,
+    "airport-safety": 64
+  },
+  "impact_tag_counts": {
+    "ICAO·FAA·NFPA 규정": 3,
+    "배터리·친환경약제·신기종": 19,
+    "인력·정원·교대": 20,
+    "장비·신기술": 8,
+    "정규직화·자회사·노사": 51,
+    "법령·제도·정책": 22,
+    "사고·현장사례": 69,
+    "산업안전·중대재해": 4
+  },
+  "translation": {
+    "cached": 41,
+    "translated": 5,
+    "failed": 0,
+    "pending": 0
+  },
+  "feed_health": {
+    "ok": 45,
+    "total": 45,
+    "feeds": [
+      {
+        "name": "응급의료",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 100,
+        "error": ""
+      },
+      {
+        "name": "응급의료체계",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 56,
+        "error": ""
+      },
+      {
+        "name": "응급의료법",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 22,
+        "error": ""
+      },
+      {
+        "name": "중앙응급의료센터",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 52,
+        "error": ""
+      },
+      {
+        "name": "119 구급대",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 62,
+        "error": ""
+      },
+      {
+        "name": "응급의료 site:korea.kr",
+        "lang": "ko",
+        "categories": [
+          "ems"
+        ],
+        "ok": true,
+        "count": 79,
+        "error": ""
+      },
+      {
+        "name": "응급구조사",
+        "lang": "ko",
+        "categories": [
+          "paramedic"
+        ],
+        "ok": true,
+        "count": 38,
+        "error": ""
+      },
+      {
+        "name": "응급구조사 업무범위",
+        "lang": "ko",
+        "categories": [
+          "paramedic"
+        ],
+        "ok": true,
+        "count": 17,
+        "error": ""
+      },
+      {
+        "name": "대한응급구조사협회",
+        "lang": "ko",
+        "categories": [
+          "paramedic"
+        ],
+        "ok": true,
+        "count": 6,
+        "error": ""
+      },
+      {
+        "name": "응급구조사 채용",
+        "lang": "ko",
+        "categories": [
+          "paramedic"
+        ],
+        "ok": true,
+        "count": 9,
+        "error": ""
+      },
+      {
+        "name": "공항소방",
+        "lang": "ko",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 33,
+        "error": ""
+      },
+      {
+        "name": "공항소방대",
+        "lang": "ko",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 25,
+        "error": ""
+      },
+      {
+        "name": "인천공항 소방",
+        "lang": "ko",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 18,
+        "error": ""
+      },
+      {
+        "name": "한국공항공사 소방",
+        "lang": "ko",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 35,
+        "error": ""
+      },
+      {
+        "name": "항공기 화재 구조",
+        "lang": "ko",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 13,
+        "error": ""
+      },
+      {
+        "name": "\"airport fire\" OR \"ARFF\"",
+        "lang": "en",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 36,
+        "error": ""
+      },
+      {
+        "name": "\"airport rescue and firefighting\"",
+        "lang": "en",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 9,
+        "error": ""
+      },
+      {
+        "name": "airport firefighters ARFF training OR truck OR station",
+        "lang": "en",
+        "categories": [
+          "airport-fire"
+        ],
+        "ok": true,
+        "count": 4,
+        "error": ""
+      },
+      {
+        "name": "ICAO \"Annex 14\" OR \"Doc 9137\" fire",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 2,
+        "error": ""
+      },
+      {
+        "name": "FAA ARFF OR \"Part 139\"",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 8,
+        "error": ""
+      },
+      {
+        "name": "NFPA 403 OR NFPA 414",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 0,
+        "error": ""
+      },
+      {
+        "name": "aircraft \"lithium battery\" fire",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 21,
+        "error": ""
+      },
+      {
+        "name": "PFAS airport firefighting foam",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 8,
+        "error": ""
+      },
+      {
+        "name": "eVTOL OR \"electric aircraft\" firefighting",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 6,
+        "error": ""
+      },
+      {
+        "name": "국토교통부 항공안전 소방",
+        "lang": "ko",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 8,
+        "error": ""
+      },
+      {
+        "name": "공항소방 인력 OR 장비 기준",
+        "lang": "ko",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 18,
+        "error": ""
+      },
+      {
+        "name": "항공기 사고 소방 대응",
+        "lang": "ko",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 19,
+        "error": ""
+      },
+      {
+        "name": "공항소방 신형 소방차 OR 소화약제",
+        "lang": "ko",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 0,
+        "error": ""
+      },
+      {
+        "name": "ICAO \"rescue and fire fighting\" airport",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 3,
+        "error": ""
+      },
+      {
+        "name": "ARFF OR firefighting site:faa.gov",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 39,
+        "error": ""
+      },
+      {
+        "name": "인천공항 정규직",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 3,
+        "error": ""
+      },
+      {
+        "name": "인천공항 자회사",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 48,
+        "error": ""
+      },
+      {
+        "name": "한국공항공사 자회사",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 42,
+        "error": ""
+      },
+      {
+        "name": "공공기관 비정규직 정규직화",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 1,
+        "error": ""
+      },
+      {
+        "name": "인천공항시설관리 OR 인천공항운영서비스 OR KAC공항서비스 OR 남부공항서비스",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 9,
+        "error": ""
+      },
+      {
+        "name": "공무직 자회사 처우 OR 정원 OR 노사",
+        "lang": "ko",
+        "categories": [
+          "regularization"
+        ],
+        "ok": true,
+        "count": 8,
+        "error": ""
+      },
+      {
+        "name": "공항 안전직",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 1,
+        "error": ""
+      },
+      {
+        "name": "인천공항 안전",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 53,
+        "error": ""
+      },
+      {
+        "name": "한국공항공사 안전",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 63,
+        "error": ""
+      },
+      {
+        "name": "공항 중대재해",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 18,
+        "error": ""
+      },
+      {
+        "name": "공항 산업안전 OR 방재",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 17,
+        "error": ""
+      },
+      {
+        "name": "공항 안전관리 인력 OR 교대",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 52,
+        "error": ""
+      },
+      {
+        "name": "공항 안전 site:korea.kr",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 100,
+        "error": ""
+      },
+      {
+        "name": "공항 OR 항공안전 site:molit.go.kr",
+        "lang": "ko",
+        "categories": [
+          "airport-safety"
+        ],
+        "ok": true,
+        "count": 42,
+        "error": ""
+      },
+      {
+        "name": "FAA 보도자료",
+        "lang": "en",
+        "categories": [
+          "impact-factors"
+        ],
+        "ok": true,
+        "count": 13,
+        "error": ""
+      }
+    ]
+  }
+}
