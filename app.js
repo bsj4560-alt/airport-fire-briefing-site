@@ -192,7 +192,7 @@ function renderList() {
   const filtered = state.query || state.tag || state.unread || state.days || state.lang !== 'all';
   const message = filtered ? '조건에 맞는 기사가 없습니다.'
     : state.tab === 'bookmarks' ? '북마크한 기사가 없습니다. 카드의 ☆를 누르면 여기에 모입니다.'
-      : '아직 수집된 기사가 없습니다. 다음 자동 갱신 뒤에 다시 열어 주세요.';
+      : '아직 게시된 기사가 없습니다. 다음 게시 후 다시 열어 주세요.';
   $('list').replaceChildren(el('div', { className: 'empty' }, el('p', {}, message),
     filtered ? el('button', { type: 'button', className: 'btn', onclick: resetFilters }, '필터 모두 지우기') : ''));
 }
@@ -214,7 +214,7 @@ function resetFilters() {
 }
 
 function renderHeader() {
-  $('updated').textContent = meta.updated_at_kst ? `${meta.updated_at_kst} 업데이트 (KST)` : '아직 업데이트 기록이 없습니다';
+  $('updated').textContent = meta.updated_at_kst ? `${meta.updated_at_kst} 자료 수집 (KST)` : '아직 자료 수집 기록이 없습니다';
   const fresh = articles.filter((a) => Date.now() - Date.parse(a.published_at) <= DAY).length;
   $('new-count').textContent = `최근 24시간 신규 ${fresh}건`;
   $('new-count').hidden = false;
@@ -281,7 +281,7 @@ async function load(manual = false) {
     renderHeader();
     renderBriefings(Array.isArray(briefings) ? briefings : []);
     update();
-    if (manual) toast(changed ? '새 기사로 갱신했습니다.' : '이미 최신 상태입니다.');
+    if (manual) toast(changed ? '새 기사로 갱신했습니다.' : '공개된 자료가 이전과 같습니다.');
   } catch (error) {
     console.error(error);
     if (articles.length) toast('새로 불러오지 못했습니다. 인터넷 연결을 확인해 주세요.');
